@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Feedback</h1>
+        <div class="navbar">
+            <a href="index.html">Home</a>
+            <a href="complaints.html">View Complaints</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="feedbacks.html">View Feedback</a>
+        </div>
+        <form id="feedbackForm">
+            <label>Student Name</label>
+            <input type="text" id="name" required>
+
+            <label>Feedback</label>
+            <textarea id="feedbackText" required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <a href="feedbacks.html">
+            <button type="button">View Feedback</button>
+        </a>
+
+        <div id="message"></div>
+    </div>
+
+    <script src="feedback.js"></script>
+</body>
+
+</html>

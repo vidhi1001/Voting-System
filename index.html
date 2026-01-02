@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Grievance Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Student Grievance Submission</h1>
+        <div class="navbar">
+            <a href="index.html">Home</a>
+            <a href="complaints.html">View Complaints</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="feedbacks.html">View Feedback</a>
+        </div>
+
+        <form id="complaintForm">
+            <label>Student ID</label>
+            <input type="text" id="studentId" required>
+
+            <label>Complaint Title</label>
+            <input type="text" id="title" required>
+
+            <label>Complaint Description</label>
+            <textarea id="description" required></textarea>
+
+            <button type="submit">Submit Complaint</button>
+        </form>
+
+        <a href="complaints.html">
+            <button type="button">View Complaints</button>
+        </a>
+
+        <div id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
